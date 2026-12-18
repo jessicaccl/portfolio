@@ -128,7 +128,7 @@ export const caseStudies: CaseStudy[] = [
       'Quem procura terapia pela primeira vez costuma travar na escolha do psicólogo, numa lista enorme só com foto e preço.',
     role: 'Fui PO e desenvolvedora: escrevi o backlog e os critérios de aceite, defini a regra do matching e desenvolvi do banco às telas, tratando a anamnese como dado sensível de saúde (LGPD).',
     result:
-      'No ar com anamnese só de marcar, até 3 indicações por compatibilidade, agendamento e as áreas da paciente, da psicóloga e da administração, que dá para testar com um clique.',
+      'No ar com anamnese só de marcar, até 3 indicações por compatibilidade, agendamento e as áreas da paciente, da psicóloga e da administração, que dá para testar com um clique. Mais de 700 testes automatizados.',
     gallery: {
       address: 'clinicaonlineportfolio.netlify.app',
       screens: [
