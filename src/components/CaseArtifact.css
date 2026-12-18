@@ -1,0 +1,38 @@
+/* Ficha pautada com margem terracota, no mesmo papel do "Sobre mim" */
+.case-artifact {
+  margin: 1.5rem 0 0;
+  padding: 1.125rem 1.375rem 1.25rem 1.625rem;
+  border-left: 3px solid var(--color-accent);
+  background:
+    repeating-linear-gradient(transparent 0 27px, var(--color-lav-soft) 27px 28px) 0 2.75rem / 100%
+      no-repeat,
+    var(--color-paper);
+  box-shadow: 0 1px 0 var(--color-rule-soft);
+  line-height: 28px;
+}
+
+.case-artifact__label {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  line-height: 1.5;
+  color: var(--color-accent);
+}
+
+.case-artifact__line {
+  margin: 0;
+}
+
+.case-artifact__line + .case-artifact__line {
+  margin-top: 0.25rem;
+}
+
+.case-artifact__list {
+  margin: 0.25rem 0 0;
+  padding-left: 1.25rem;
+  color: var(--color-text-muted);
+}
+
+.case-artifact strong {
+  color: var(--color-text);
+}

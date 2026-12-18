@@ -6,7 +6,7 @@ export type ImpactStat = { value: string; label: string }
 export const impactStats: ImpactStat[] = [
   { value: '+150', label: 'motos numa plataforma de rastreamento própria' },
   { value: '4', label: 'agentes de IA em produção, monitorados todo dia' },
-  { value: '89', label: 'testes automatizados no Assina+' },
+  { value: '106', label: 'testes automatizados no Assina+' },
   { value: '10 anos', label: 'à frente de um negócio próprio' },
 ]
 
@@ -27,6 +27,14 @@ export type CaseStudy = {
   art: CaseArt
   // Resumo de uma linha para o card
   summary: string
+  // Um artefato real de PO (história, critério, decisão). **texto** vira negrito.
+  artifact: CaseArtifact
+}
+
+export type CaseArtifact = {
+  label: string
+  lines: string[]
+  list?: string[]
 }
 
 export type CaseArt =
@@ -59,6 +67,17 @@ export const caseStudies: CaseStudy[] = [
     ],
     art: { kind: 'shot', file: 'crm-pro-funil', tone: 'lav' },
     summary: 'Funil de vendas recebendo leads reais por webhook.',
+    artifact: {
+      label: 'História com critérios de aceite',
+      lines: [
+        '**Como** dona de um pequeno negócio, **quero** que as respostas do quiz do meu site virem negócios no funil automaticamente, **para** não perder nenhum lead nem digitar dados.',
+      ],
+      list: [
+        'A resposta do quiz aparece em “Prospecto” sem nenhuma ação manual.',
+        'Se a pessoa já é cliente (mesmo e-mail ou telefone), o negócio é ligado ao cadastro existente.',
+        'O mesmo envio recebido duas vezes não gera duplicata.',
+      ],
+    },
   },
   {
     title: 'Plataforma de rastreamento',
@@ -71,6 +90,13 @@ export const caseStudies: CaseStudy[] = [
     note: '“Bloquear o inadimplente, nunca com a moto em movimento.” A regra de negócio mais importante virou critério de aceite.',
     art: { kind: 'map' },
     summary: 'Bloqueio do inadimplente, nunca com a moto em movimento.',
+    artifact: {
+      label: 'Critério de aceite',
+      lines: [
+        '**Dado** um cliente inadimplente, **quando** a moto estiver parada, **então** o bloqueio é feito automaticamente.',
+        '**Dado** que a moto está em movimento, **então** o bloqueio não acontece e só é feito quando ela parar.',
+      ],
+    },
   },
   {
     title: 'Assina+',
@@ -79,7 +105,7 @@ export const caseStudies: CaseStudy[] = [
       'Negócios por assinatura precisam saber quanto vão receber e quem está atrasando, antes que o atraso vire prejuízo.',
     role: 'Defini as regras de cobrança e de provisão, escrevi os critérios de aceite e desenvolvi a API e a interface com testes automatizados.',
     result:
-      'Quem gerencia vê antes o que vai receber e quem está atrasando: a provisão por faixa de atraso mostra o risco antes de virar prejuízo, e os lembretes de cobrança saem sozinhos. As regras de cobrança são cobertas por 89 testes.',
+      'Quem gerencia vê antes o que vai receber e quem está atrasando: a provisão por faixa de atraso mostra o risco antes de virar prejuízo, e os lembretes de cobrança saem sozinhos. As regras de cobrança são cobertas por 106 testes.',
     gallery: {
       address: 'assina+ · demonstração',
       screens: [
@@ -95,7 +121,14 @@ export const caseStudies: CaseStudy[] = [
       },
     ],
     art: { kind: 'shot', file: 'assina-mais-provisoes', tone: 'olive' },
-    summary: 'Cobrança e provisão de assinaturas, com 89 testes.',
+    summary: 'Cobrança e provisão de assinaturas, com 106 testes.',
+    artifact: {
+      label: 'Regra de negócio',
+      lines: [
+        '**Dado** uma cobrança pendente, **quando** faltarem 3 dias para o vencimento, **então** o cliente recebe um lembrete, e outro no dia do vencimento.',
+        'O mesmo lembrete nunca sai duas vezes para a mesma cobrança.',
+      ],
+    },
   },
   {
     title: 'Agentes de IA no atendimento',
@@ -108,6 +141,13 @@ export const caseStudies: CaseStudy[] = [
     note: 'A IA atende, cobra e agenda. Quando o cliente propõe um acordo, quem assume é uma pessoa.',
     art: { kind: 'chat' },
     summary: 'Quatro agentes em produção; no acordo, quem assume é uma pessoa.',
+    artifact: {
+      label: 'Decisão: até onde a IA vai',
+      lines: [
+        'O agente de cobrança negocia, mas não fecha o acordo sozinho: quando o cliente aceita uma proposta, a equipe é acionada no Slack para confirmar.',
+        '**Por quê:** acordo financeiro precisa de uma pessoa responsável por ele.',
+      ],
+    },
   },
   {
     title: 'Monitoramento dos atendimentos',
@@ -120,6 +160,12 @@ export const caseStudies: CaseStudy[] = [
     note: 'Medir a qualidade do atendimento é o que mostra se a IA está ajudando o cliente ou só respondendo rápido.',
     art: { kind: 'monitor' },
     summary: 'Qualidade, resolução, recorrência e satisfação dos agentes e da equipe num só lugar.',
+    artifact: {
+      label: 'Decisão de discovery',
+      lines: [
+        '**Resolução vem antes de tempo médio.** Atendimento rápido que não resolve volta como recorrência, então o painel olha primeiro se o problema foi resolvido e só depois quanto tempo levou.',
+      ],
+    },
   },
   {
     title: 'Clínica Online',
@@ -140,6 +186,12 @@ export const caseStudies: CaseStudy[] = [
     links: [{ label: 'Ver demo', href: 'https://clinicaonlineportfolio.netlify.app' }],
     art: { kind: 'shot', file: 'clinica-indicacoes', tone: 'olive' },
     summary: 'Anamnese e matching que indicam até 3 psicólogos compatíveis.',
+    artifact: {
+      label: 'Critério de aceite',
+      lines: [
+        '**Dado** que existe psicólogo ativo, mas ninguém atinge a nota mínima, **quando** a paciente termina a anamnese, **então** ela vê os mais próximos com o aviso “Encaixe aproximado”, e nunca uma tela vazia.',
+      ],
+    },
   },
   {
     title: 'ERP de locação',
@@ -152,6 +204,16 @@ export const caseStudies: CaseStudy[] = [
     note: 'Nenhuma melhoria vai ao ar sem passar pelos critérios de aceite e pelo teste de regressão.',
     art: { kind: 'erp' },
     summary: 'Do cadastro ao pós-venda; nada vai ao ar sem critérios e regressão.',
+    artifact: {
+      label: 'História com critérios de aceite',
+      lines: [
+        '**Como** financeiro, **quero** que o pagamento confirmado dê baixa sozinho na cobrança, **para** não conferir uma a uma.',
+      ],
+      list: [
+        'Pix, boleto ou cartão confirmado pelo provedor deixa a cobrança como paga, sem ação manual.',
+        'O mesmo aviso de pagamento recebido duas vezes não dá baixa duas vezes.',
+      ],
+    },
   },
   {
     title: 'Loja Irmãs Amare',
@@ -164,6 +226,13 @@ export const caseStudies: CaseStudy[] = [
     note: 'Lançar em 15 dias foi, antes de tudo, decidir o que ficava de fora.',
     art: { kind: 'shot', file: 'amare-home', tone: 'terra' },
     summary: 'Do zero ao checkout com Pix, cartão e boleto em 15 dias.',
+    artifact: {
+      label: 'Priorização',
+      lines: [
+        '**Ficou para depois do lançamento:** recuperação de carrinho abandonado, avaliações com foto, cupons e programa de fidelidade.',
+        '**Regra do sprint:** escopo congelado. Toda ideia nova vai para a Fase 2.',
+      ],
+    },
     links: [{ label: 'Ver a loja', href: 'https://amare-omega.vercel.app' }],
   },
 ]

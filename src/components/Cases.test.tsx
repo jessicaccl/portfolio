@@ -77,6 +77,18 @@ describe('Cases em destaque (US07)', () => {
     }
   }, 20_000)
 
+  it('cada case mostra um artefato de PO, com as palavras-chave em negrito', async () => {
+    render(<Cases />)
+
+    for (const item of caseStudies) {
+      const { dialog } = await openCase(item.title)
+      const artifact = within(dialog).getByRole('region', { name: `Artefato de PO: ${item.artifact.label}` })
+      expect(artifact).not.toHaveTextContent('**')
+    }
+    const { dialog } = await openCase('Clínica Online')
+    expect(within(dialog).getByText('Dado', { selector: 'strong' })).toBeInTheDocument()
+  }, 20_000)
+
   it('nos cases da empresa, fala do trabalho em time e não tem links', async () => {
     render(<Cases />)
 

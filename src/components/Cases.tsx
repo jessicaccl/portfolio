@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, type MouseEvent } from 'react'
 import { caseStudies, type CaseStudy } from '../content/home'
 import { track } from '../lib/analytics'
 import { CaseArt } from './case-art/CaseArt'
+import { CaseArtifact } from './CaseArtifact'
 import { CaseGallery } from './CaseGallery'
 import { ExternalLink } from './ExternalLink'
 import './Cases.css'
@@ -247,6 +248,7 @@ export function Cases() {
                 <dd>{active.result}</dd>
               </div>
             </dl>
+            <CaseArtifact artifact={active.artifact} />
             {active.links && (
               <p className="case-dialog__links">
                 {active.links.map((link) => (
