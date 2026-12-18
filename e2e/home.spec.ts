@@ -6,7 +6,7 @@ const headline = 'Product Owner que une negócio, tecnologia e qualidade.'
 test('a home abre com o título da página e a proposta de valor', async ({ page }) => {
   await page.goto('/')
 
-  await expect(page).toHaveTitle('Jessica Lima · PO técnica')
+  await expect(page).toHaveTitle('Jessica Lima · PO técnica · AI Builder')
   await expect(page.getByRole('heading', { level: 1, name: headline })).toBeVisible()
 })
 
@@ -101,7 +101,7 @@ test.describe('menu no desktop (US10)', () => {
 test('a página tem prévia de compartilhamento com imagem (US11)', async ({ page, request }) => {
   await page.goto('/')
 
-  await expect(page.locator('meta[property="og:title"]')).toHaveAttribute('content', 'Jessica Lima · PO técnica')
+  await expect(page.locator('meta[property="og:title"]')).toHaveAttribute('content', 'Jessica Lima · PO técnica · AI Builder')
   await expect(page.locator('meta[property="og:description"]')).toHaveAttribute('content', /Product Owner/)
   const image = await page.locator('meta[property="og:image"]').getAttribute('content')
   expect(image).toMatch(/\/og-image\.png$/)

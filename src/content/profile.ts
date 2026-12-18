@@ -1,10 +1,10 @@
 // Fonte única dos dados pessoais usados no site e nos testes.
 export const profile = {
   name: 'Jessica Lima',
-  role: 'Produto · Qualidade de Software · Desenvolvimento com IA',
+  role: 'PO técnica · AI Builder',
   headline: 'Product Owner que une negócio, tecnologia e qualidade.',
   subheadline:
-    'PO técnica: escrevo os critérios, testo, homologo com quem usa e monitoro depois da entrega.',
+    'Entendo o negócio, desenvolvo com IA e garanto a qualidade, do critério de aceite ao monitoramento depois da entrega.',
   links: {
     linkedin: 'https://www.linkedin.com/in/jessica-lima-8ba677275/',
     github: 'https://github.com/jessicaccl',

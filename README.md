@@ -1,7 +1,7 @@
 # Portfólio · Jessica Lima
 
 > **Product Owner que une negócio, tecnologia e qualidade.**
-> PO técnica: escrevo os critérios, testo, homologo com quem usa e monitoro depois da entrega.
+> PO técnica · AI Builder. Entendo o negócio, desenvolvo com IA e garanto a qualidade, do critério de aceite ao monitoramento depois da entrega.
 
 Este repositório é o meu portfólio e também um case: ele foi construído como um produto, com PRD, user stories, critérios de aceite e qualidade verificada a cada mudança.
 
