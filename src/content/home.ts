@@ -44,7 +44,7 @@ export const caseStudies: CaseStudy[] = [
       'Pequenas empresas perdem leads entre planilhas e WhatsApp e não enxergam o próprio funil de vendas.',
     role: 'Fiz o discovery, o roadmap em 7 fases e as histórias com critérios de aceite, e desenvolvi o sistema do banco ao deploy.',
     result:
-      'No ar com funil em Kanban, painel de resultados, ficha do cliente e multiempresa. Já recebe leads reais de um quiz de diagnóstico, por webhook.',
+      'Os leads de um quiz de diagnóstico entram sozinhos no funil, por webhook, sem ninguém copiar de planilha ou WhatsApp. O dono passa a ver em que etapa as vendas param.',
     gallery: {
       address: 'crm-pro-jessica.vercel.app',
       screens: [
@@ -67,7 +67,7 @@ export const caseStudies: CaseStudy[] = [
       'A plataforma terceirizada era cara e instável, e a operação não podia confiar na localização da frota.',
     role: 'Auxiliei na descoberta da conexão dos rastreadores com a rede e fiz a migração da frota, veículo a veículo.',
     result:
-      'Construímos uma plataforma própria para mais de 150 motos, com bloqueio automático de inadimplentes, cerca virtual e custo menor de rastreamento.',
+      'Construímos uma plataforma própria para mais de 150 motos, e a operação voltou a confiar na localização da frota, com custo de rastreamento menor. O bloqueio do inadimplente passou a ser automático, e nunca com a moto em movimento.',
     note: '“Bloquear o inadimplente, nunca com a moto em movimento.” A regra de negócio mais importante virou critério de aceite.',
     art: { kind: 'map' },
     summary: 'Bloqueio do inadimplente, nunca com a moto em movimento.',
@@ -79,7 +79,7 @@ export const caseStudies: CaseStudy[] = [
       'Negócios por assinatura precisam saber quanto vão receber e quem está atrasando, antes que o atraso vire prejuízo.',
     role: 'Defini as regras de cobrança e de provisão, escrevi os critérios de aceite e desenvolvi a API e a interface com testes automatizados.',
     result:
-      'Painel com receita recorrente, previsão, aging e provisão por faixa de atraso, lembretes automáticos por e-mail e 89 testes automatizados.',
+      'Quem gerencia vê antes o que vai receber e quem está atrasando: a provisão por faixa de atraso mostra o risco antes de virar prejuízo, e os lembretes de cobrança saem sozinhos. As regras de cobrança são cobertas por 89 testes.',
     gallery: {
       address: 'assina+ · demonstração',
       screens: [
@@ -104,7 +104,7 @@ export const caseStudies: CaseStudy[] = [
       'Cobrança, atendimento financeiro e pós-venda precisavam de resposta rápida, sem sobrecarregar a equipe.',
     role: 'Desenvolvo e monitoro os agentes todos os dias, definindo até onde a IA vai e em que momento a equipe assume.',
     result:
-      'Colocamos em produção agentes de venda, locação, financeiro e pós-venda. O de cobrança negocia com clientes em atraso e aciona a equipe quando há acordo.',
+      'Com os agentes que colocamos em produção, clientes em atraso negociam com o agente de cobrança a qualquer hora, e a equipe só entra quando já existe acordo para fechar. Venda, locação, financeiro e pós-venda ganharam primeiro atendimento sem fila.',
     note: 'A IA atende, cobra e agenda. Quando o cliente propõe um acordo, quem assume é uma pessoa.',
     art: { kind: 'chat' },
     summary: 'Quatro agentes em produção; no acordo, quem assume é uma pessoa.',
@@ -116,7 +116,7 @@ export const caseStudies: CaseStudy[] = [
       'Com agentes de IA e a equipe atendendo juntos, faltava ver num só lugar se cada atendimento resolvia o problema do cliente.',
     role: 'Defini os indicadores com a gestão e desenvolvi o painel que acompanha a qualidade dos atendimentos dos agentes e da equipe.',
     result:
-      'Num só painel, o time mede resolução, recorrência dos clientes, tempo médio, satisfação, picos de atendimento e a divisão entre agentes de IA e equipe.',
+      'O time e a gestão deixaram de avaliar o atendimento por impressão: resolução, recorrência, tempo e satisfação dos agentes de IA e da equipe aparecem lado a lado, e fica claro onde ajustar cada agente.',
     note: 'Medir a qualidade do atendimento é o que mostra se a IA está ajudando o cliente ou só respondendo rápido.',
     art: { kind: 'monitor' },
     summary: 'Qualidade, resolução, recorrência e satisfação dos agentes e da equipe num só lugar.',
@@ -128,7 +128,7 @@ export const caseStudies: CaseStudy[] = [
       'Quem procura terapia pela primeira vez costuma travar na escolha do psicólogo, numa lista enorme só com foto e preço.',
     role: 'Fui PO e desenvolvedora: escrevi o backlog e os critérios de aceite, defini a regra do matching e desenvolvi do banco às telas, tratando a anamnese como dado sensível de saúde (LGPD).',
     result:
-      'No ar com anamnese só de marcar, até 3 indicações por compatibilidade, agendamento e as áreas da paciente, da psicóloga e da administração, que dá para testar com um clique. Mais de 700 testes automatizados.',
+      'A pessoa sai da anamnese com até 3 psicólogos compatíveis e o motivo de cada indicação, em vez de uma lista para filtrar sozinha. Havendo psicólogo ativo, ninguém sai sem indicação. Dá para testar como paciente, psicóloga ou administração com um clique, e são mais de 700 testes automatizados.',
     gallery: {
       address: 'clinicaonlineportfolio.netlify.app',
       screens: [
@@ -148,7 +148,7 @@ export const caseStudies: CaseStudy[] = [
       'Gestão e operação trazem demandas todos os dias para o sistema que sustenta contratos, manutenção, estoque e financeiro.',
     role: 'Levanto e especifico as demandas, desenvolvo melhorias e novas funcionalidades com IA e valido cada entrega contra os critérios de aceite.',
     result:
-      'O time evolui continuamente os módulos operacional, gerencial e financeiro, com pagamentos integrados e baixa automática, assinatura digital de contratos e consulta de infrações.',
+      'Com a baixa automática dos pagamentos que o time integrou, o financeiro deixou de conferir cobrança por cobrança. Os contratos passaram a ser assinados digitalmente e as infrações são consultadas direto no sistema.',
     note: 'Nenhuma melhoria vai ao ar sem passar pelos critérios de aceite e pelo teste de regressão.',
     art: { kind: 'erp' },
     summary: 'Do cadastro ao pós-venda; nada vai ao ar sem critérios e regressão.',
@@ -160,7 +160,7 @@ export const caseStudies: CaseStudy[] = [
       'Depois de 10 anos de loja física, a marca precisava vender online sem depender de plataforma pronta e sem perder o atendimento próximo.',
     role: 'Sou PO, QA e desenvolvedora: cortei o escopo para lançar em 15 dias, desenhei o checkout e testei a compra de ponta a ponta.',
     result:
-      'Loja com vitrine, “compre o look”, checkout com Pix, cartão e boleto, cálculo de frete, painel de pedidos e estoque e área da cliente.',
+      'A marca passou a vender online em 15 dias sem perder o atendimento próximo: a cliente monta o look, paga com Pix, cartão ou boleto e acompanha o pedido, e o estoque fica num só painel.',
     note: 'Lançar em 15 dias foi, antes de tudo, decidir o que ficava de fora.',
     art: { kind: 'shot', file: 'amare-home', tone: 'terra' },
     summary: 'Do zero ao checkout com Pix, cartão e boleto em 15 dias.',
