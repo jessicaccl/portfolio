@@ -32,14 +32,14 @@ async function openCase(title: string) {
 const companyCases = caseStudies.filter((item) => item.context.startsWith('Locadora'))
 
 describe('Cases em destaque (US07)', () => {
-  it('a esteira mostra os 7 cases, cada um com contexto, título e resumo', () => {
+  it('a esteira mostra os 8 cases, cada um com contexto, título e resumo', () => {
     render(<Cases />)
 
     const cards = screen.getAllByRole('article')
     expect(cards.map((card) => within(card).getByRole('heading').textContent)).toEqual(
       caseStudies.map((item) => item.title),
     )
-    expect(cards).toHaveLength(7)
+    expect(cards).toHaveLength(8)
     expect(
       screen.getByRole('heading', { name: 'Monitoramento dos atendimentos' }),
     ).toBeInTheDocument()

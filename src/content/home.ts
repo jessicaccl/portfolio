@@ -122,6 +122,26 @@ export const caseStudies: CaseStudy[] = [
     summary: 'Qualidade, resolução, recorrência e satisfação dos agentes e da equipe num só lugar.',
   },
   {
+    title: 'Clínica Online',
+    context: 'Projeto autoral · no ar',
+    problem:
+      'Quem procura terapia pela primeira vez costuma travar na escolha do psicólogo, numa lista enorme só com foto e preço.',
+    role: 'Fui PO e desenvolvedora: escrevi o backlog e os critérios de aceite, defini a regra do matching e desenvolvi do banco às telas, tratando a anamnese como dado sensível de saúde (LGPD).',
+    result:
+      'No ar com anamnese só de marcar, até 3 indicações por compatibilidade, agendamento e as áreas da paciente, da psicóloga e da administração, que dá para testar com um clique.',
+    gallery: {
+      address: 'clinicaonlineportfolio.netlify.app',
+      screens: [
+        { label: 'Indicações', file: 'clinica-indicacoes', alt: 'Três psicólogos indicados por compatibilidade na Clínica Online' },
+        { label: 'Anamnese', file: 'clinica-anamnese', alt: 'Anamnese só de marcar da Clínica Online' },
+        { label: 'Painel da psicóloga', file: 'clinica-painel', alt: 'Painel da psicóloga com as próximas sessões na Clínica Online' },
+      ],
+    },
+    links: [{ label: 'Ver demo', href: 'https://clinicaonlineportfolio.netlify.app' }],
+    art: { kind: 'shot', file: 'clinica-indicacoes', tone: 'olive' },
+    summary: 'Anamnese e matching que indicam até 3 psicólogos compatíveis.',
+  },
+  {
     title: 'ERP de locação',
     context: 'Locadora de motos · com o time',
     problem:
