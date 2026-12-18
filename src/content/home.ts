@@ -29,7 +29,11 @@ export type CaseStudy = {
   summary: string
   // Um artefato real de PO (história, critério, decisão). **texto** vira negrito.
   artifact: CaseArtifact
+  // Decisões de arquitetura, resumidas dos ADRs do projeto (sem código)
+  decisions?: CaseDecision[]
 }
+
+export type CaseDecision = { adr: string; title: string; why: string; cost: string }
 
 export type CaseArtifact = {
   label: string
@@ -186,6 +190,26 @@ export const caseStudies: CaseStudy[] = [
     links: [{ label: 'Ver demo', href: 'https://clinicaonlineportfolio.netlify.app' }],
     art: { kind: 'shot', file: 'clinica-indicacoes', tone: 'olive' },
     summary: 'Anamnese e matching que indicam até 3 psicólogos compatíveis.',
+    decisions: [
+      {
+        adr: 'ADR 001',
+        title: 'O matching é uma regra pura, separada do banco e das telas',
+        why: 'A parte mais sensível do produto pode ser testada caso a caso, sem banco nem internet: três indicações, só uma, empate e encaixe aproximado.',
+        cost: 'Mais camadas no código do que um projeto pequeno costuma ter.',
+      },
+      {
+        adr: 'ADR 003',
+        title: 'A anamnese começa sem cadastro, com uma sessão anônima',
+        why: 'Pedir conta antes da primeira pergunta afasta quem está procurando ajuda. Mesmo anônima, a sessão já fica protegida pelas regras de acesso do banco, e cada leitura da anamnese é registrada.',
+        cost: 'Quem troca de aparelho no meio da anamnese perde o que respondeu.',
+      },
+      {
+        adr: 'ADR 006',
+        title: 'O pagamento fica fora da plataforma',
+        why: 'Cobrar dentro dela exigiria conta em meio de pagamento, repasse ao psicólogo e estornos, com custo e risco sem acrescentar ao que o produto precisa provar.',
+        cost: 'O valor é combinado direto com o profissional. Se a cobrança voltar, ela entra como uma etapa entre escolher o horário e confirmar.',
+      },
+    ],
     artifact: {
       label: 'Critério de aceite',
       lines: [

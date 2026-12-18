@@ -89,6 +89,18 @@ describe('Cases em destaque (US07)', () => {
     expect(within(dialog).getByText('Dado', { selector: 'strong' })).toBeInTheDocument()
   }, 20_000)
 
+  it('a Clínica Online mostra as decisões de arquitetura, com o porquê e o custo aceito', async () => {
+    render(<Cases />)
+
+    const { dialog } = await openCase('Clínica Online')
+    const decisions = within(dialog).getByRole('region', { name: 'Decisões de arquitetura' })
+    const items = within(decisions).getAllByRole('listitem')
+    expect(items).toHaveLength(3)
+    for (const item of items) {
+      expect(item).toHaveTextContent(/Por quê\..+Custo aceito\./)
+    }
+  })
+
   it('nos cases da empresa, fala do trabalho em time e não tem links', async () => {
     render(<Cases />)
 

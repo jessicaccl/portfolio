@@ -3,6 +3,7 @@ import { caseStudies, type CaseStudy } from '../content/home'
 import { track } from '../lib/analytics'
 import { CaseArt } from './case-art/CaseArt'
 import { CaseArtifact } from './CaseArtifact'
+import { CaseDecisions } from './CaseDecisions'
 import { CaseGallery } from './CaseGallery'
 import { ExternalLink } from './ExternalLink'
 import './Cases.css'
@@ -249,6 +250,7 @@ export function Cases() {
               </div>
             </dl>
             <CaseArtifact artifact={active.artifact} />
+            {active.decisions && <CaseDecisions decisions={active.decisions} />}
             {active.links && (
               <p className="case-dialog__links">
                 {active.links.map((link) => (
